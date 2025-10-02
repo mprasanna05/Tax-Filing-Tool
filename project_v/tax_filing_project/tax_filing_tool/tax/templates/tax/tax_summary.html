@@ -1,0 +1,11 @@
+{% extends 'tax/base.html' %}
+
+{% block content %}
+<h2>Tax Summary</h2>
+<p><strong>Annual Income:</strong> ${{ tax_profile.annual_income }}</p>
+<p><strong>Deductions:</strong> ${{ tax_profile.deductions }}</p>
+<p><strong>Tax Paid:</strong> ${{ tax_profile.tax_paid }}</p>
+<p><strong>Calculated Tax:</strong> ${{ calculated_tax }}</p>
+<p><strong>Tax Balance:</strong> ${{ tax_balance }}</p>
+<a href="{% url 'tax_dashboard' %}">Edit Details</a>
+{% endblock %}
